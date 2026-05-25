@@ -1,0 +1,39 @@
+# macOS
+.DS_Store
+
+# Drupal generated files
+web/sites/default/files/*
+!web/sites/default/files/.gitkeep
+
+# Drupal private files
+web/sites/default/private/*
+
+# Twig/PHP cache
+web/sites/default/files/php/
+web/sites/default/files/js/
+web/sites/default/files/css/
+
+# DDEV
+.ddev/.webimageBuild/Dockerfile*
+
+# Logs
+*.log
+
+# Environment files
+.env
+
+# IDE
+.vscode/settings.json
+
+# Node
+node_modules/
+
+# Composer vendor binaries
+vendor/bin/
+
+# Temporary files
+tmp/
+temp/
+
+# OS files
+Thumbs.db
