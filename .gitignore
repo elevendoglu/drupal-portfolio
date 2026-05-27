@@ -36,4 +36,7 @@ tmp/
 temp/
 
 # OS files
-Thumbs.db/vendor/
+
+# Composer dependencies
+vendor/
+vendor/bin/
