@@ -36,4 +36,4 @@ tmp/
 temp/
 
 # OS files
-Thumbs.db
+Thumbs.db/vendor/
