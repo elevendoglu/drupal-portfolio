@@ -1,7 +1,11 @@
 global-styling:
   css:
     theme:
-      css/style.css: {}
+      css/base/global.css: {}
+      css/layout/page.css: {}
+      css/components/header.css: {}
+      css/components/navigation.css: {}
+      css/components/footer.css: {}
   js:
     js/main.js: {}
   dependencies:
